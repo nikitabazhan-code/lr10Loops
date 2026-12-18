@@ -6,3 +6,4 @@ while (i <= 10) {
   console.log(`${number} x ${i} = ${number * i}`);
   i++;
 }
+// LR10 task2
